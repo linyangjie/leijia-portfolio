@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="雷嘉｜新媒体内容策划、短视频编导、品牌内容作品集">
+<title>雷嘉｜新媒体内容作品集</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav">
+<a class="brand" href="#home">LEI JIA <span>/ PORTFOLIO</span></a>
+<nav>
+<a href="#about">关于我</a><a href="#work">作品</a><a href="#cases">案例拆解</a>
+<a href="#breakdown">爆款拆解</a><a href="#scripts">脚本</a><a href="#method">方法论</a><a href="#contact">联系</a>
+</nav>
+<button id="menuBtn">☰</button>
+</header>
+
+<main>
+<section id="home" class="hero"><div class="hero-bg"></div><div class="hero-content">
+<p class="eyebrow">NEW MEDIA CONTENT · 2027 GRADUATE</p>
+<h1 id="heroTitle"></h1><p id="heroSubtitle" class="hero-subtitle"></p>
+<div id="stats" class="stats"></div>
+<div class="actions"><a class="btn dark" href="#work">查看精选作品</a><a class="btn" href="#method">我的内容方法论</a></div>
+</div></section>
+
+<section id="about" class="section"><div class="head"><p class="eyebrow">01 / ABOUT</p><h2>我是谁，以及我能解决什么问题</h2></div>
+<div class="about-grid"><p id="aboutText" class="lead"></p><div id="skills" class="skill-grid"></div></div></section>
+
+<section id="work" class="section"><div class="head"><p class="eyebrow">02 / SELECTED WORKS</p><h2>精选作品</h2><p>不把800+条作品全部塞给HR，只展示最能证明能力的代表作。</p></div>
+<div id="filters" class="filters"></div><div id="workGrid" class="grid"></div></section>
+
+<section id="cases" class="section dark-section"><div class="head"><p class="eyebrow">03 / CASE STUDIES</p><h2>项目案例拆解</h2><p>回答“做了什么、为什么这样做、结果如何”。</p></div><div id="casesList"></div></section>
+
+<section id="breakdown" class="section"><div class="head"><p class="eyebrow">04 / VIRAL BREAKDOWN</p><h2>爆款拆解</h2><p>展示选题、Hook、结构、节奏、数据与复盘。</p></div><div id="breakdowns" class="two-grid"></div></section>
+
+<section id="scripts" class="section cream"><div class="head"><p class="eyebrow">05 / SCRIPT & IDEATION</p><h2>独立创作 · 脚本与分镜</h2><p>把“我会写”变成可以被招聘方快速理解的证据。</p></div><div id="scriptsList"></div></section>
+
+<section id="method" class="section"><div class="head"><p class="eyebrow">06 / CONTENT METHOD</p><h2>我的内容工作流</h2></div><div id="methodFlow" class="method-flow"></div><div id="methodNote" class="note"></div></section>
+
+<section id="contact" class="section contact"><div class="head"><p class="eyebrow">07 / CONTACT</p><h2>如果你正在寻找一个能把内容真正落地的人</h2><p id="contactText"></p></div>
+<div class="actions"><a id="email" class="btn dark">发送邮件</a><a id="resume" class="btn" target="_blank">查看 / 下载简历</a></div></section>
+</main>
+
+<footer><span>© <span id="year"></span> LEI JIA</span><span>新媒体内容策划 · 短视频编导 · 品牌内容运营</span></footer>
+
+<div id="modal" class="modal"><div class="backdrop"></div><div class="panel"><button id="close">×</button><div id="media"></div><div class="modal-copy"><p id="modalCat" class="eyebrow"></p><h3 id="modalTitle"></h3><p id="modalDesc"></p><a id="external" target="_blank">打开原平台作品 ↗</a></div></div></div>
+<script src="content.js"></script><script src="app.js"></script>
+</body></html>
